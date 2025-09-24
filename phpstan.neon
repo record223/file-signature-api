@@ -1,0 +1,19 @@
+# phpstan.neon
+parameters:
+    # Poziom strictness (0-9)
+    level: 9
+
+    # Ścieżki do analizy
+    paths:
+        - app/
+        - config/
+        - database/migrations/
+        - routes/
+        - tests/
+
+    # Ścieżki do pominięcia
+    excludePaths:
+        - bootstrap/
+        - storage/
+        - vendor/
+        - node_modules/

@@ -1,0 +1,14 @@
+## Pint - sprawdzenie stylu
+#vendor/bin/pint --test
+#
+## Pint - naprawa stylu
+#vendor/bin/pint
+#
+## PHPStan - analiza
+#vendor/bin/phpstan analyse
+#
+## Rector - sprawdzenie refactoringu
+#vendor/bin/rector --dry-run
+#
+## Rector - zastosowanie refactoringu
+#vendor/bin/rector
